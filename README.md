@@ -9,7 +9,7 @@ Anotações dos meus estudos de redes. Começo cibersegurança na FIAP em fevere
 
 Rodei no Prompt de Comando do Windows.
 
-- Endereço IPv4: 192.168.15.102
+- Endereço IPv4: 192.168.15.xxx
 - Gateway padrão: 192.168.15.1
 
 O IPv4 é o IP privado do meu PC, só vale dentro de casa. O gateway é o IP do meu roteador, a porta de saída da rede. Apareceu também um adaptador do Radmin VPN, com IP começando em 26. Esse não é da minha rede de casa, é uma rede virtual que o programa cria. Li ele errado na primeira vez.
@@ -50,7 +50,7 @@ Cada linha é um roteador, e a primeira é sempre o meu gateway. Se travasse já
 Rodei netstat -an.
 
 - TCP 127.0.0.1:62504 → 0.0.0.0:0 LISTENING
-- TCP 192.168.15.102:49660 → 4.150.223.97:443 ESTABLISHED
+- TCP 192.168.15.xxx:49660 → 4.150.223.97:443 ESTABLISHED
 
 LISTENING é um programa esperando alguém chamar naquela porta. ESTABLISHED é uma conversa acontecendo agora. Na segunda linha, a 443 do servidor é o HTTPS, e a 49660 é uma porta alta que meu PC sorteou só pra essa conversa. O servidor usa porta baixa e fixa pra ser achado, e eu uso porta alta sorteada porque sou o cliente. O 127.0.0.1 é o próprio PC falando consigo mesmo.
 
@@ -73,3 +73,4 @@ Próximo passo: baixar a Kali nova de novo, com calma, e começar o terminal Lin
 ## O que estou estudando
 
 DNS, IP, gateway, DHCP, máscara de rede, portas, TCP e UDP, modelo OSI. Próximos: Linux, SSH, firewall e pentest web.
+
