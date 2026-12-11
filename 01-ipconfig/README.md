@@ -1,4 +1,5 @@
-ipconfig
+# ipconfig
+
 O ipconfig mostra a configuração de rede do meu PC. Rodei no Prompt de Comando do Windows.
 
 O que apareceu
